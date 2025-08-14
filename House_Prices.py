@@ -2,6 +2,8 @@
 import streamlit as st
 import pandas as pd
 
+st.set_page_config(page_title="House Prices", page_icon="🏡", layout="centered")
+
 df = pd.read_csv('/Users/sid/Desktop/Kaggle_Competitions/House_Prices/train.csv')
 
 st.title("House Prices Dataset Explorer")
